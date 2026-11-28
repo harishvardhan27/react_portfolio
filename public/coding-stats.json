@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-27T21:33:11.256Z",
+  "generatedAt": "2026-11-28T20:28:59.959Z",
   "leetcode": {
     "platform": "LeetCode",
     "username": "HarishVardhan27",
     "profileUrl": "https://leetcode.com/u/HarishVardhan27/",
     "solved": {
-      "total": 887,
+      "total": 888,
       "easy": 344,
-      "medium": 463,
+      "medium": 464,
       "hard": 80
     },
     "beats": {
@@ -15,7 +15,7 @@
       "medium": "98.9",
       "hard": "95.7"
     },
-    "globalRanking": 52597,
+    "globalRanking": 52621,
     "reputation": 0,
     "country": "India",
     "contest": {
@@ -43,7 +43,7 @@
       "Daily Coding Challenge"
     ],
     "activeBadge": "Daily Coding Challenge",
-    "lastUpdated": "2026-11-27T21:33:11.256Z"
+    "lastUpdated": "2026-11-28T20:28:59.544Z"
   },
   "codeforces": {
     "platform": "Codeforces",
@@ -70,7 +70,7 @@
       "maxRatingGain": 403,
       "maxRatingDrop": -112
     },
-    "lastUpdated": "2026-11-27T21:33:07.723Z"
+    "lastUpdated": "2026-11-28T20:28:59.426Z"
   },
   "codechef": {
     "platform": "CodeChef",
@@ -86,7 +86,7 @@
     "solved": {
       "total": 68
     },
-    "lastUpdated": "2026-11-27T21:33:07.943Z"
+    "lastUpdated": "2026-11-28T20:28:59.507Z"
   },
   "gfg": {
     "platform": "GeeksforGeeks",
@@ -102,7 +102,7 @@
     "codingScore": 750,
     "instituteRank": 28,
     "maxStreak": 2,
-    "lastUpdated": "2026-11-27T21:33:08.666Z"
+    "lastUpdated": "2026-11-28T20:28:59.612Z"
   },
   "hackerrank": {
     "platform": "HackerRank",
@@ -147,7 +147,7 @@
     "solved": {
       "total": 162
     },
-    "lastUpdated": "2026-11-27T21:33:07.731Z"
+    "lastUpdated": "2026-11-28T20:28:59.423Z"
   },
   "codestudio": {
     "platform": "CodeStudio",
@@ -165,7 +165,7 @@
     "badges": [
       "Arrays achiever"
     ],
-    "lastUpdated": "2026-11-27T21:33:08.258Z"
+    "lastUpdated": "2026-11-28T20:28:59.886Z"
   },
   "atcoder": {
     "platform": "AtCoder",
@@ -173,14 +173,14 @@
     "profileUrl": "https://atcoder.jp/users/HarishVardhan27",
     "rating": 151,
     "highestRating": 151,
-    "rank": 54865,
-    "topPercent": "44.11",
+    "rank": 55082,
+    "topPercent": "44.29",
     "ratedContests": 3,
     "bestPerformance": 762,
     "lastCompeted": "2026/11/21",
     "solved": {
       "total": 9
     },
-    "lastUpdated": "2026-11-27T21:33:08.351Z"
+    "lastUpdated": "2026-11-28T20:28:59.959Z"
   }
 }
