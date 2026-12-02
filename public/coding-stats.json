@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-01T02:55:37.914Z",
+  "generatedAt": "2026-12-02T11:06:32.999Z",
   "leetcode": {
     "platform": "LeetCode",
     "username": "HarishVardhan27",
     "profileUrl": "https://leetcode.com/u/HarishVardhan27/",
     "solved": {
-      "total": 891,
-      "easy": 345,
-      "medium": 465,
+      "total": 892,
+      "easy": 344,
+      "medium": 467,
       "hard": 81
     },
     "beats": {
@@ -15,7 +15,7 @@
       "medium": "98.9",
       "hard": "95.8"
     },
-    "globalRanking": 52335,
+    "globalRanking": 51854,
     "reputation": 0,
     "country": "India",
     "contest": {
@@ -44,7 +44,7 @@
       "Daily Coding Challenge"
     ],
     "activeBadge": "Daily Coding Challenge",
-    "lastUpdated": "2026-12-01T02:55:37.528Z"
+    "lastUpdated": "2026-12-02T11:06:32.425Z"
   },
   "codeforces": {
     "platform": "Codeforces",
@@ -71,23 +71,23 @@
       "maxRatingGain": 403,
       "maxRatingDrop": -112
     },
-    "lastUpdated": "2026-12-01T02:55:37.461Z"
+    "lastUpdated": "2026-12-02T11:06:32.379Z"
   },
   "codechef": {
     "platform": "CodeChef",
     "username": "harish_vardhan",
     "profileUrl": "https://www.codechef.com/users/harish_vardhan",
-    "rating": 240,
+    "rating": 1466,
     "highestRating": 1651,
-    "stars": 1,
-    "division": "Div 4",
-    "globalRank": 156035,
-    "countryRank": 151396,
+    "stars": 2,
+    "division": "Div 3",
+    "globalRank": 30575,
+    "countryRank": 29050,
     "contests": 16,
     "solved": {
       "total": 68
     },
-    "lastUpdated": "2026-12-01T02:55:37.594Z"
+    "lastUpdated": "2026-12-02T11:06:32.597Z"
   },
   "gfg": {
     "platform": "GeeksforGeeks",
@@ -103,7 +103,7 @@
     "codingScore": 750,
     "instituteRank": 28,
     "maxStreak": 2,
-    "lastUpdated": "2026-12-01T02:55:37.620Z"
+    "lastUpdated": "2026-12-02T11:06:32.497Z"
   },
   "hackerrank": {
     "platform": "HackerRank",
@@ -148,7 +148,7 @@
     "solved": {
       "total": 162
     },
-    "lastUpdated": "2026-12-01T02:55:37.384Z"
+    "lastUpdated": "2026-12-02T11:06:32.351Z"
   },
   "codestudio": {
     "platform": "CodeStudio",
@@ -166,7 +166,7 @@
     "badges": [
       "Arrays achiever"
     ],
-    "lastUpdated": "2026-12-01T02:55:37.914Z"
+    "lastUpdated": "2026-12-02T11:06:32.999Z"
   },
   "atcoder": {
     "platform": "AtCoder",
@@ -182,6 +182,6 @@
     "solved": {
       "total": 9
     },
-    "lastUpdated": "2026-12-01T02:55:37.584Z"
+    "lastUpdated": "2026-12-02T11:06:32.830Z"
   }
 }
