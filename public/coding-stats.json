@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-06T07:59:17.358Z",
+  "generatedAt": "2026-12-06T20:49:42.039Z",
   "leetcode": {
     "platform": "LeetCode",
     "username": "HarishVardhan27",
     "profileUrl": "https://leetcode.com/u/HarishVardhan27/",
     "solved": {
-      "total": 898,
+      "total": 899,
       "easy": 344,
       "medium": 472,
-      "hard": 82
+      "hard": 83
     },
     "beats": {
       "easy": "99.5",
       "medium": "98.9",
-      "hard": "95.9"
+      "hard": "96.0"
     },
-    "globalRanking": 51587,
+    "globalRanking": 50943,
     "reputation": 0,
     "country": "India",
     "contest": {
@@ -44,7 +44,7 @@
       "Daily Coding Challenge"
     ],
     "activeBadge": "Daily Coding Challenge",
-    "lastUpdated": "2026-12-06T07:59:16.887Z"
+    "lastUpdated": "2026-12-06T20:49:41.871Z"
   },
   "codeforces": {
     "platform": "Codeforces",
@@ -71,7 +71,7 @@
       "maxRatingGain": 403,
       "maxRatingDrop": -112
     },
-    "lastUpdated": "2026-12-06T07:59:16.670Z"
+    "lastUpdated": "2026-12-06T20:49:41.609Z"
   },
   "codechef": {
     "platform": "CodeChef",
@@ -87,7 +87,7 @@
     "solved": {
       "total": 68
     },
-    "lastUpdated": "2026-12-06T07:59:16.944Z"
+    "lastUpdated": "2026-12-06T20:49:41.760Z"
   },
   "gfg": {
     "platform": "GeeksforGeeks",
@@ -103,7 +103,7 @@
     "codingScore": 750,
     "instituteRank": 28,
     "maxStreak": 2,
-    "lastUpdated": "2026-12-06T07:59:16.931Z"
+    "lastUpdated": "2026-12-06T20:49:42.021Z"
   },
   "hackerrank": {
     "platform": "HackerRank",
@@ -148,7 +148,7 @@
     "solved": {
       "total": 162
     },
-    "lastUpdated": "2026-12-06T07:59:16.758Z"
+    "lastUpdated": "2026-12-06T20:49:41.584Z"
   },
   "codestudio": {
     "platform": "CodeStudio",
@@ -166,7 +166,7 @@
     "badges": [
       "Arrays achiever"
     ],
-    "lastUpdated": "2026-12-06T07:59:17.358Z"
+    "lastUpdated": "2026-12-06T20:49:42.020Z"
   },
   "atcoder": {
     "platform": "AtCoder",
@@ -182,6 +182,6 @@
     "solved": {
       "total": 9
     },
-    "lastUpdated": "2026-12-06T07:59:17.303Z"
+    "lastUpdated": "2026-12-06T20:49:42.039Z"
   }
 }
