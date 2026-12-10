@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-09T11:51:36.361Z",
+  "generatedAt": "2026-12-10T03:29:19.161Z",
   "leetcode": {
     "platform": "LeetCode",
     "username": "HarishVardhan27",
     "profileUrl": "https://leetcode.com/u/HarishVardhan27/",
     "solved": {
-      "total": 901,
+      "total": 902,
       "easy": 344,
       "medium": 474,
-      "hard": 83
+      "hard": 84
     },
     "beats": {
       "easy": "99.5",
       "medium": "98.9",
-      "hard": "95.9"
+      "hard": "96.0"
     },
     "globalRanking": 50556,
     "reputation": 0,
@@ -44,7 +44,7 @@
       "Daily Coding Challenge"
     ],
     "activeBadge": "Daily Coding Challenge",
-    "lastUpdated": "2026-12-09T11:51:35.853Z"
+    "lastUpdated": "2026-12-10T03:29:18.909Z"
   },
   "codeforces": {
     "platform": "Codeforces",
@@ -71,7 +71,7 @@
       "maxRatingGain": 403,
       "maxRatingDrop": -112
     },
-    "lastUpdated": "2026-12-09T11:51:35.600Z"
+    "lastUpdated": "2026-12-10T03:29:18.419Z"
   },
   "codechef": {
     "platform": "CodeChef",
@@ -81,13 +81,13 @@
     "highestRating": 1651,
     "stars": 2,
     "division": "Div 3",
-    "globalRank": 29790,
-    "countryRank": 28289,
+    "globalRank": 30178,
+    "countryRank": 28667,
     "contests": 16,
     "solved": {
       "total": 71
     },
-    "lastUpdated": "2026-12-09T11:51:35.795Z"
+    "lastUpdated": "2026-12-10T03:29:18.624Z"
   },
   "gfg": {
     "platform": "GeeksforGeeks",
@@ -103,7 +103,7 @@
     "codingScore": 750,
     "instituteRank": 28,
     "maxStreak": 2,
-    "lastUpdated": "2026-12-09T11:51:35.834Z"
+    "lastUpdated": "2026-12-10T03:29:18.991Z"
   },
   "hackerrank": {
     "platform": "HackerRank",
@@ -148,7 +148,7 @@
     "solved": {
       "total": 162
     },
-    "lastUpdated": "2026-12-09T11:51:36.173Z"
+    "lastUpdated": "2026-12-10T03:29:18.508Z"
   },
   "codestudio": {
     "platform": "CodeStudio",
@@ -166,7 +166,7 @@
     "badges": [
       "Arrays achiever"
     ],
-    "lastUpdated": "2026-12-09T11:51:36.361Z"
+    "lastUpdated": "2026-12-10T03:29:18.923Z"
   },
   "atcoder": {
     "platform": "AtCoder",
@@ -182,6 +182,6 @@
     "solved": {
       "total": 9
     },
-    "lastUpdated": "2026-12-09T11:51:36.144Z"
+    "lastUpdated": "2026-12-10T03:29:19.161Z"
   }
 }
