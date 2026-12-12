@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T06:04:25.488Z",
+  "generatedAt": "2026-12-12T06:02:04.873Z",
   "leetcode": {
     "platform": "LeetCode",
     "username": "HarishVardhan27",
     "profileUrl": "https://leetcode.com/u/HarishVardhan27/",
     "solved": {
-      "total": 903,
+      "total": 904,
       "easy": 344,
-      "medium": 475,
+      "medium": 476,
       "hard": 84
     },
     "beats": {
@@ -15,7 +15,7 @@
       "medium": "99.0",
       "hard": "96.0"
     },
-    "globalRanking": 50409,
+    "globalRanking": 50276,
     "reputation": 0,
     "country": "India",
     "contest": {
@@ -44,7 +44,7 @@
       "Daily Coding Challenge"
     ],
     "activeBadge": "Daily Coding Challenge",
-    "lastUpdated": "2026-12-11T06:04:24.459Z"
+    "lastUpdated": "2026-12-12T06:02:04.628Z"
   },
   "codeforces": {
     "platform": "Codeforces",
@@ -71,7 +71,7 @@
       "maxRatingGain": 403,
       "maxRatingDrop": -112
     },
-    "lastUpdated": "2026-12-11T06:04:24.050Z"
+    "lastUpdated": "2026-12-12T06:02:03.723Z"
   },
   "codechef": {
     "platform": "CodeChef",
@@ -87,7 +87,7 @@
     "solved": {
       "total": 71
     },
-    "lastUpdated": "2026-12-11T06:04:24.212Z"
+    "lastUpdated": "2026-12-12T06:02:03.948Z"
   },
   "gfg": {
     "platform": "GeeksforGeeks",
@@ -95,15 +95,15 @@
     "profileUrl": "https://www.geeksforgeeks.org/profile/harishvawvad",
     "solved": {
       "total": 220,
-      "basic": 37,
-      "easy": 45,
+      "basic": 36,
+      "easy": 46,
       "medium": 115,
       "hard": 23
     },
     "codingScore": 750,
     "instituteRank": 28,
     "maxStreak": 2,
-    "lastUpdated": "2026-12-11T06:04:24.413Z"
+    "lastUpdated": "2026-12-12T06:02:04.023Z"
   },
   "hackerrank": {
     "platform": "HackerRank",
@@ -148,7 +148,7 @@
     "solved": {
       "total": 162
     },
-    "lastUpdated": "2026-12-11T06:04:25.488Z"
+    "lastUpdated": "2026-12-12T06:02:03.687Z"
   },
   "codestudio": {
     "platform": "CodeStudio",
@@ -166,7 +166,7 @@
     "badges": [
       "Arrays achiever"
     ],
-    "lastUpdated": "2026-12-11T06:04:24.557Z"
+    "lastUpdated": "2026-12-12T06:02:04.258Z"
   },
   "atcoder": {
     "platform": "AtCoder",
@@ -174,14 +174,14 @@
     "profileUrl": "https://atcoder.jp/users/HarishVardhan27",
     "rating": 151,
     "highestRating": 151,
-    "rank": 54861,
-    "topPercent": "44.09",
+    "rank": 55158,
+    "topPercent": "44.07",
     "ratedContests": 3,
-    "bestPerformance": 763,
+    "bestPerformance": 762,
     "lastCompeted": "2026/11/21",
     "solved": {
       "total": 9
     },
-    "lastUpdated": "2026-12-11T06:04:24.911Z"
+    "lastUpdated": "2026-12-12T06:02:04.873Z"
   }
 }
