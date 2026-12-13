@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-12T06:02:04.873Z",
+  "generatedAt": "2026-12-13T04:48:51.895Z",
   "leetcode": {
     "platform": "LeetCode",
     "username": "HarishVardhan27",
     "profileUrl": "https://leetcode.com/u/HarishVardhan27/",
     "solved": {
-      "total": 904,
+      "total": 905,
       "easy": 344,
-      "medium": 476,
+      "medium": 477,
       "hard": 84
     },
     "beats": {
@@ -15,7 +15,7 @@
       "medium": "99.0",
       "hard": "96.0"
     },
-    "globalRanking": 50276,
+    "globalRanking": 50115,
     "reputation": 0,
     "country": "India",
     "contest": {
@@ -44,7 +44,7 @@
       "Daily Coding Challenge"
     ],
     "activeBadge": "Daily Coding Challenge",
-    "lastUpdated": "2026-12-12T06:02:04.628Z"
+    "lastUpdated": "2026-12-13T04:48:51.895Z"
   },
   "codeforces": {
     "platform": "Codeforces",
@@ -71,7 +71,7 @@
       "maxRatingGain": 403,
       "maxRatingDrop": -112
     },
-    "lastUpdated": "2026-12-12T06:02:03.723Z"
+    "lastUpdated": "2026-12-13T04:48:51.018Z"
   },
   "codechef": {
     "platform": "CodeChef",
@@ -87,7 +87,7 @@
     "solved": {
       "total": 71
     },
-    "lastUpdated": "2026-12-12T06:02:03.948Z"
+    "lastUpdated": "2026-12-13T04:48:51.244Z"
   },
   "gfg": {
     "platform": "GeeksforGeeks",
@@ -103,7 +103,7 @@
     "codingScore": 750,
     "instituteRank": 28,
     "maxStreak": 2,
-    "lastUpdated": "2026-12-12T06:02:04.023Z"
+    "lastUpdated": "2026-12-13T04:48:51.592Z"
   },
   "hackerrank": {
     "platform": "HackerRank",
@@ -148,7 +148,7 @@
     "solved": {
       "total": 162
     },
-    "lastUpdated": "2026-12-12T06:02:03.687Z"
+    "lastUpdated": "2026-12-13T04:48:51.122Z"
   },
   "codestudio": {
     "platform": "CodeStudio",
@@ -166,7 +166,7 @@
     "badges": [
       "Arrays achiever"
     ],
-    "lastUpdated": "2026-12-12T06:02:04.258Z"
+    "lastUpdated": "2026-12-13T04:48:51.594Z"
   },
   "atcoder": {
     "platform": "AtCoder",
@@ -174,7 +174,7 @@
     "profileUrl": "https://atcoder.jp/users/HarishVardhan27",
     "rating": 151,
     "highestRating": 151,
-    "rank": 55158,
+    "rank": 55202,
     "topPercent": "44.07",
     "ratedContests": 3,
     "bestPerformance": 762,
@@ -182,6 +182,6 @@
     "solved": {
       "total": 9
     },
-    "lastUpdated": "2026-12-12T06:02:04.873Z"
+    "lastUpdated": "2026-12-13T04:48:51.840Z"
   }
 }
