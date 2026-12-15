@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:56:09.974Z",
+  "generatedAt": "2026-12-15T10:15:14.461Z",
   "leetcode": {
     "platform": "LeetCode",
     "username": "HarishVardhan27",
@@ -15,7 +15,7 @@
       "medium": "99.0",
       "hard": "96.0"
     },
-    "globalRanking": 50007,
+    "globalRanking": 49896,
     "reputation": 0,
     "country": "India",
     "contest": {
@@ -44,7 +44,7 @@
       "Daily Coding Challenge"
     ],
     "activeBadge": "Daily Coding Challenge",
-    "lastUpdated": "2026-12-14T03:56:09.727Z"
+    "lastUpdated": "2026-12-15T10:15:13.417Z"
   },
   "codeforces": {
     "platform": "Codeforces",
@@ -71,7 +71,7 @@
       "maxRatingGain": 403,
       "maxRatingDrop": -112
     },
-    "lastUpdated": "2026-12-14T03:56:09.417Z"
+    "lastUpdated": "2026-12-15T10:15:13.240Z"
   },
   "codechef": {
     "platform": "CodeChef",
@@ -87,7 +87,7 @@
     "solved": {
       "total": 71
     },
-    "lastUpdated": "2026-12-14T03:56:09.613Z"
+    "lastUpdated": "2026-12-15T10:15:13.625Z"
   },
   "gfg": {
     "platform": "GeeksforGeeks",
@@ -103,7 +103,7 @@
     "codingScore": 750,
     "instituteRank": 28,
     "maxStreak": 2,
-    "lastUpdated": "2026-12-14T03:56:09.670Z"
+    "lastUpdated": "2026-12-15T10:15:13.968Z"
   },
   "hackerrank": {
     "platform": "HackerRank",
@@ -148,7 +148,7 @@
     "solved": {
       "total": 162
     },
-    "lastUpdated": "2026-12-14T03:56:09.457Z"
+    "lastUpdated": "2026-12-15T10:15:13.300Z"
   },
   "codestudio": {
     "platform": "CodeStudio",
@@ -166,22 +166,22 @@
     "badges": [
       "Arrays achiever"
     ],
-    "lastUpdated": "2026-12-14T03:56:09.974Z"
+    "lastUpdated": "2026-12-15T10:15:14.461Z"
   },
   "atcoder": {
     "platform": "AtCoder",
     "username": "HarishVardhan27",
     "profileUrl": "https://atcoder.jp/users/HarishVardhan27",
-    "rating": 151,
-    "highestRating": 151,
-    "rank": 55202,
-    "topPercent": "44.07",
+    "rating": 152,
+    "highestRating": 152,
+    "rank": 55137,
+    "topPercent": "44.02",
     "ratedContests": 3,
-    "bestPerformance": 762,
+    "bestPerformance": 768,
     "lastCompeted": "2026/11/21",
     "solved": {
       "total": 9
     },
-    "lastUpdated": "2026-12-14T03:56:09.923Z"
+    "lastUpdated": "2026-12-15T10:15:14.388Z"
   }
 }
