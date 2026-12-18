@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:46:19.115Z",
+  "generatedAt": "2026-12-18T17:48:44.503Z",
   "leetcode": {
     "platform": "LeetCode",
     "username": "HarishVardhan27",
@@ -15,13 +15,13 @@
       "medium": "99.0",
       "hard": "96.1"
     },
-    "globalRanking": 49658,
+    "globalRanking": 49524,
     "reputation": 0,
     "country": "India",
     "contest": {
       "attended": 35,
       "rating": 2076,
-      "globalRank": 15309,
+      "globalRank": 15346,
       "topPercentage": "1.78",
       "badge": "Knight"
     },
@@ -44,7 +44,7 @@
       "Daily Coding Challenge"
     ],
     "activeBadge": "Daily Coding Challenge",
-    "lastUpdated": "2026-12-18T05:46:18.703Z"
+    "lastUpdated": "2026-12-18T17:48:43.963Z"
   },
   "codeforces": {
     "platform": "Codeforces",
@@ -71,7 +71,7 @@
       "maxRatingGain": 403,
       "maxRatingDrop": -112
     },
-    "lastUpdated": "2026-12-18T05:46:18.594Z"
+    "lastUpdated": "2026-12-18T17:48:43.778Z"
   },
   "codechef": {
     "platform": "CodeChef",
@@ -87,7 +87,7 @@
     "solved": {
       "total": 71
     },
-    "lastUpdated": "2026-12-18T05:46:18.888Z"
+    "lastUpdated": "2026-12-18T17:48:44.004Z"
   },
   "gfg": {
     "platform": "GeeksforGeeks",
@@ -103,7 +103,7 @@
     "codingScore": 750,
     "instituteRank": 28,
     "maxStreak": 2,
-    "lastUpdated": "2026-12-18T05:46:18.605Z"
+    "lastUpdated": "2026-12-18T17:48:44.201Z"
   },
   "hackerrank": {
     "platform": "HackerRank",
@@ -148,7 +148,7 @@
     "solved": {
       "total": 162
     },
-    "lastUpdated": "2026-12-18T05:46:18.584Z"
+    "lastUpdated": "2026-12-18T17:48:43.922Z"
   },
   "codestudio": {
     "platform": "CodeStudio",
@@ -166,7 +166,7 @@
     "badges": [
       "Arrays achiever"
     ],
-    "lastUpdated": "2026-12-18T05:46:19.115Z"
+    "lastUpdated": "2026-12-18T17:48:44.503Z"
   },
   "atcoder": {
     "platform": "AtCoder",
@@ -182,6 +182,6 @@
     "solved": {
       "total": 9
     },
-    "lastUpdated": "2026-12-18T05:46:19.054Z"
+    "lastUpdated": "2026-12-18T17:48:44.245Z"
   }
 }
