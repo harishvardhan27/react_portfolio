@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:14:23.321Z",
+  "generatedAt": "2026-12-22T06:56:26.019Z",
   "leetcode": {
     "platform": "LeetCode",
     "username": "HarishVardhan27",
@@ -44,7 +44,7 @@
       "Daily Coding Challenge"
     ],
     "activeBadge": "Daily Coding Challenge",
-    "lastUpdated": "2026-12-21T21:14:22.867Z"
+    "lastUpdated": "2026-12-22T06:56:25.497Z"
   },
   "codeforces": {
     "platform": "Codeforces",
@@ -71,7 +71,7 @@
       "maxRatingGain": 403,
       "maxRatingDrop": -112
     },
-    "lastUpdated": "2026-12-21T21:14:22.568Z"
+    "lastUpdated": "2026-12-22T06:56:25.110Z"
   },
   "codechef": {
     "platform": "CodeChef",
@@ -87,7 +87,7 @@
     "solved": {
       "total": 71
     },
-    "lastUpdated": "2026-12-21T21:14:22.823Z"
+    "lastUpdated": "2026-12-22T06:56:25.325Z"
   },
   "gfg": {
     "platform": "GeeksforGeeks",
@@ -103,7 +103,7 @@
     "codingScore": 750,
     "instituteRank": 28,
     "maxStreak": 2,
-    "lastUpdated": "2026-12-21T21:14:22.862Z"
+    "lastUpdated": "2026-12-22T06:56:25.644Z"
   },
   "hackerrank": {
     "platform": "HackerRank",
@@ -148,7 +148,7 @@
     "solved": {
       "total": 162
     },
-    "lastUpdated": "2026-12-21T21:14:22.626Z"
+    "lastUpdated": "2026-12-22T06:56:25.293Z"
   },
   "codestudio": {
     "platform": "CodeStudio",
@@ -166,7 +166,7 @@
     "badges": [
       "Arrays achiever"
     ],
-    "lastUpdated": "2026-12-21T21:14:23.321Z"
+    "lastUpdated": "2026-12-22T06:56:26.018Z"
   },
   "atcoder": {
     "platform": "AtCoder",
@@ -175,13 +175,13 @@
     "rating": 152,
     "highestRating": 152,
     "rank": 54923,
-    "topPercent": "43.92",
+    "topPercent": "44.14",
     "ratedContests": 3,
     "bestPerformance": 768,
     "lastCompeted": "2026/11/21",
     "solved": {
       "total": 9
     },
-    "lastUpdated": "2026-12-21T21:14:23.240Z"
+    "lastUpdated": "2026-12-22T06:56:25.635Z"
   }
 }
