@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:46:02.906Z",
+  "generatedAt": "2026-12-25T18:55:25.065Z",
   "leetcode": {
     "platform": "LeetCode",
     "username": "HarishVardhan27",
@@ -15,7 +15,7 @@
       "medium": "99.0",
       "hard": "96.3"
     },
-    "globalRanking": 48915,
+    "globalRanking": 48779,
     "reputation": 0,
     "country": "India",
     "contest": {
@@ -44,7 +44,7 @@
       "Daily Coding Challenge"
     ],
     "activeBadge": "Daily Coding Challenge",
-    "lastUpdated": "2026-12-25T06:46:02.351Z"
+    "lastUpdated": "2026-12-25T18:55:24.901Z"
   },
   "codeforces": {
     "platform": "Codeforces",
@@ -71,7 +71,7 @@
       "maxRatingGain": 403,
       "maxRatingDrop": -112
     },
-    "lastUpdated": "2026-12-25T06:46:02.311Z"
+    "lastUpdated": "2026-12-25T18:55:23.869Z"
   },
   "codechef": {
     "platform": "CodeChef",
@@ -87,7 +87,7 @@
     "solved": {
       "total": 71
     },
-    "lastUpdated": "2026-12-25T06:46:02.550Z"
+    "lastUpdated": "2026-12-25T18:55:24.149Z"
   },
   "gfg": {
     "platform": "GeeksforGeeks",
@@ -103,7 +103,7 @@
     "codingScore": 750,
     "instituteRank": 28,
     "maxStreak": 2,
-    "lastUpdated": "2026-12-25T06:46:02.904Z"
+    "lastUpdated": "2026-12-25T18:55:24.858Z"
   },
   "hackerrank": {
     "platform": "HackerRank",
@@ -148,7 +148,7 @@
     "solved": {
       "total": 162
     },
-    "lastUpdated": "2026-12-25T06:46:02.585Z"
+    "lastUpdated": "2026-12-25T18:55:24.197Z"
   },
   "codestudio": {
     "platform": "CodeStudio",
@@ -166,7 +166,7 @@
     "badges": [
       "Arrays achiever"
     ],
-    "lastUpdated": "2026-12-25T06:46:02.906Z"
+    "lastUpdated": "2026-12-25T18:55:24.548Z"
   },
   "atcoder": {
     "platform": "AtCoder",
@@ -175,13 +175,13 @@
     "rating": 152,
     "highestRating": 152,
     "rank": 54923,
-    "topPercent": "44.14",
+    "topPercent": "44.15",
     "ratedContests": 3,
     "bestPerformance": 768,
     "lastCompeted": "2026/11/21",
     "solved": {
       "total": 9
     },
-    "lastUpdated": "2026-12-25T06:46:02.634Z"
+    "lastUpdated": "2026-12-25T18:55:25.065Z"
   }
 }
