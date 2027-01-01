@@ -4,7 +4,7 @@
  *
  * Why: LeetCode's GraphQL API blocks browser (CORS) requests, so the site can't
  * fetch it live without a server. Instead this runs on every `npm run build`
- * (Netlify/Vercel) and `npm start`, and the site reads the static JSON instantly.
+ * (Vercel) and `npm start`, and the site reads the static JSON instantly.
  * Codeforces allows CORS, so the site also refreshes it live in the browser.
  *
  * Never fails the build: on any error the previous snapshot is kept.

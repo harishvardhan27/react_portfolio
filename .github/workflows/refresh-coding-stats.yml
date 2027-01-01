@@ -3,7 +3,7 @@ name: Refresh coding stats
 # Re-fetches LeetCode, Codeforces, CodeChef, GeeksforGeeks, HackerRank,
 # CodeStudio and AtCoder stats into public/coding-stats.json.
 # Commits only when a stat actually changed; that push triggers the normal
-# Netlify deploy, so the live site stays current without a backend.
+# Vercel deploy, so the live site stays current without a backend.
 
 on:
   schedule:
