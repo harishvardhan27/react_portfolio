@@ -2,14 +2,13 @@ import { useState, useRef } from 'react';
 import NeuralField from './NeuralField';
 import { skillCategories } from './Skills';
 import { Note } from './ui';
+import { openResume } from './ResumeViewer';
 
 const contactMethods = [
   { icon: "fas fa-envelope", label: "Email", value: "harishvardhanwd@gmail.com", link: "mailto:harishvardhanwd@gmail.com", color: "#3B9EE8" },
-  { icon: "fab fa-linkedin", label: "LinkedIn", value: "harishvardhan", link: "https://linkedin.com/in/harishvardhan27", color: "#0077B5" },
+  { icon: "fab fa-linkedin", label: "LinkedIn", value: "harishvardhan27", link: "https://linkedin.com/in/harishvardhan27", color: "#0077B5" },
   { icon: "fab fa-github", label: "GitHub", value: "harishvardhan27", link: "https://github.com/harishvardhan27", color: "#C17A35" },
-  { icon: "fas fa-user-circle", label: "Codolio", value: "Yugen27", link: "https://codolio.com/profile/Yugen27", color: "#2DB526" },
-  { icon: "fab fa-instagram", label: "Instagram", value: "harish_vardhan27", link: "https://www.instagram.com/harish_vardhan27?igsh=MWNnaTF6Zzk2YjFsdQ==", color: "#E4405F" },
-  { icon: "fas fa-phone", label: "Phone", value: "+91 97900 16953", link: "tel:+919790016953", color: "#FFA116" },
+  { icon: "fas fa-user-circle", label: "Codolio", value: "Yugen27", link: "https://codolio.com/profile/Yugen27", color: "#2DB526" }
 ];
 
 const interests = [
@@ -64,7 +63,7 @@ const Contact = () => {
             <h3 className="contact__h">Quick Actions</h3>
             <div className="actions">
               <a href={`mailto:${EMAIL}`} className="btn btn--ink">Send Message</a>
-              <a href="/resume.pdf" download="Harish_Vardhan_Resume.pdf" className="btn btn--outline">Download Resume</a>
+              <a href="/resume.pdf" className="btn btn--outline" onClick={openResume}>View Resume</a>
             </div>
 
             <h3 className="contact__h">Areas of Interest</h3>

@@ -50,13 +50,33 @@ function WorkshopSlot() {
   );
 }
 
+/* The red title slate: flips through comic panels once, then settles on the name */
+function Slate() {
+  const ref = useRef(null);
+  const [shown, setShown] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === 'undefined') { setShown(true); return undefined; }
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setShown(true); io.disconnect(); } }, { threshold: 0.6 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  return (
+    <div ref={ref} className={`slate ${shown ? 'is-shown' : ''}`} aria-hidden="true">
+      <span className="slate__panels" />
+      <span className="slate__name">Harish Vardhan</span>
+    </div>
+  );
+}
+
+const STONES = ['space', 'mind', 'reality', 'power', 'time', 'soul'];
+
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
     { icon: 'fab fa-github', link: 'https://github.com/harishvardhan27', color: '#C17A35', label: 'GitHub' },
     { icon: 'fab fa-linkedin', link: 'https://linkedin.com/in/harishvardhan27', color: '#3B9EE8', label: 'LinkedIn' },
-    { icon: 'fab fa-instagram', link: 'https://www.instagram.com/harish_vardhan27', color: '#E4405F', label: 'Instagram' },
     { icon: 'fas fa-envelope', link: 'mailto:harishvardhanwd@gmail.com', color: '#2DB526', label: 'Email' },
   ];
 
@@ -75,6 +95,8 @@ const Footer = () => {
       <WorkshopSlot />
 
       <div className="container credits__body">
+        <Slate />
+
         <dl className="roll">
           <div className="roll__row">
             <dt>Starring</dt>
@@ -94,7 +116,6 @@ const Footer = () => {
             <dt>Get In Touch</dt>
             <dd>
               <a href="mailto:harishvardhanwd@gmail.com">harishvardhanwd@gmail.com</a>
-              <a href="tel:+919790016953">+91 97900 16953</a>
             </dd>
           </div>
           <div className="roll__row">
@@ -116,6 +137,11 @@ const Footer = () => {
             <dd>React and three.js</dd>
           </div>
         </dl>
+
+        <div className="stones" aria-hidden="true">
+          {STONES.map((s) => <span key={s} className={`stone stone--${s}`} />)}
+        </div>
+        <p className="credits__signoff">Thanks for watching. Love you 3000.</p>
 
         <div className="footer__bar">
           <p>© {currentYear} Harish Vardhan. Built with React.</p>

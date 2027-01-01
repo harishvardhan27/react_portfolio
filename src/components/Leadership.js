@@ -20,14 +20,14 @@ const leadershipData = [
     id: 'placement',
     role: 'Placement Coordinator',
     org: 'Coimbatore Institute of Technology',
-    period: null,
+    period: 'Jun 2026 - May 2027',
     detail: null,
   },
   {
     id: 'mandram',
     role: 'Joint Secretary',
     org: 'Muthamizh Mandram, CIT',
-    period: null,
+    period: 'Jul 2025 - May 2026',
     detail: 'Leading cultural and tech initiatives on the CIT campus.',
   },
 ];

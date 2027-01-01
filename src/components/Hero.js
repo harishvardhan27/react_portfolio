@@ -2,6 +2,7 @@ import { useRef, useState, useEffect } from "react";
 import NeuralField from "./NeuralField";
 import { skillCategories } from "./Skills";
 import { scrollToId, Note, HandArrow } from "./ui";
+import { openResume } from "./ResumeViewer";
 
 const tech = [
   { label: "Python" },
@@ -67,8 +68,8 @@ const Hero = () => {
             <button type="button" className="btn btn--outline" onClick={() => scrollToId("contact")}>
               Get in touch
             </button>
-            <a href="/resume.pdf" download="Harish_Vardhan_Resume.pdf" className="btn btn--outline">
-              Download resume
+            <a href="/resume.pdf" className="btn btn--outline" onClick={openResume}>
+              View resume
             </a>
           </div>
 

@@ -1,6 +1,8 @@
 import React from 'react';
 import './App.css';
 import Navbar from './components/Navbar';
+import CommandBar from './components/CommandBar';
+import ResumeViewer from './components/ResumeViewer';
 import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
@@ -31,6 +33,8 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <CommandBar />
+      <ResumeViewer />
     </div>
   );
 }

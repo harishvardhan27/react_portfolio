@@ -1,5 +1,42 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { scrollToId } from './ui';
+import { openResume } from './ResumeViewer';
+
+/* Arc reactor scroll meter: ten coils fill as you read down the page; click to go back up */
+const SEGMENTS = Array.from({ length: 10 }, (_, i) => {
+  const a0 = (i / 10) * Math.PI * 2 - Math.PI / 2 + 0.07;
+  const a1 = ((i + 1) / 10) * Math.PI * 2 - Math.PI / 2 - 0.07;
+  const ro = 15, ri = 10;
+  const p = (r, a) => `${(Math.cos(a) * r).toFixed(2)} ${(Math.sin(a) * r).toFixed(2)}`;
+  return `M${p(ro, a0)} A${ro} ${ro} 0 0 1 ${p(ro, a1)} L${p(ri, a1)} A${ri} ${ri} 0 0 0 ${p(ri, a0)} Z`;
+});
+
+function ReactorMeter() {
+  const [lit, setLit] = useState(0);
+  useEffect(() => {
+    let raf = null;
+    const update = () => {
+      raf = null;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+      setLit(Math.round(pct * 10));
+    };
+    const onScroll = () => { if (raf === null) raf = requestAnimationFrame(update); };
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); if (raf) cancelAnimationFrame(raf); };
+  }, []);
+  return (
+    <button type="button" className={`reactor ${lit === 10 ? 'is-full' : ''}`} onClick={() => scrollToId('home')} aria-label={`Back to top. ${lit * 10}% of the page read`}>
+      <svg viewBox="-18 -18 36 36" aria-hidden="true">
+        <circle r="17" className="reactor__rim" />
+        {SEGMENTS.map((d, i) => <path key={i} d={d} className={i < lit ? 'reactor__seg is-on' : 'reactor__seg'} />)}
+        <circle r="6" className="reactor__core" />
+      </svg>
+    </button>
+  );
+}
 
 const links = [
   { id: 'home', label: 'Home' },
@@ -108,7 +145,12 @@ const Navbar = () => {
           </ul>
 
           <div className="nav__right">
-            <a href="/resume.pdf" download="Harish_Vardhan_Resume.pdf" className="btn btn--outline btn--sm nav__resume">
+            <button type="button" className="nav__search" onClick={() => window.dispatchEvent(new Event('open-command-bar'))} aria-label="Search the portfolio (Ctrl K)">
+              <i className="fas fa-magnifying-glass" aria-hidden="true" />
+              <kbd className="nav__kbd" aria-hidden="true">Ctrl K</kbd>
+            </button>
+            <ReactorMeter />
+            <a href="/resume.pdf" className="btn btn--outline btn--sm nav__resume" onClick={openResume}>
               Resume
             </a>
             <button
@@ -143,7 +185,7 @@ const Navbar = () => {
         </ul>
         <div className="menu__foot">
           <a href="mailto:harishvardhanwd@gmail.com" tabIndex={isMobileMenuOpen ? 0 : -1}>harishvardhanwd@gmail.com</a>
-          <a href="/resume.pdf" download="Harish_Vardhan_Resume.pdf" tabIndex={isMobileMenuOpen ? 0 : -1}>Download resume</a>
+          <a href="/resume.pdf" tabIndex={isMobileMenuOpen ? 0 : -1} onClick={(e) => { setIsMobileMenuOpen(false); openResume(e); }}>View resume</a>
         </div>
       </div>
     </>
