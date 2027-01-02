@@ -20,6 +20,7 @@ export const projectsData = [
   },
   {
     id: "explicitdetect",
+    links: [{ label: "Code", href: "https://github.com/harishvardhan27/aurasafe" }],
     title: "Explicit Content Detector",
     subtitle: "Real-Time Explicit Content Detection System",
     icon: "fas fa-shield-alt",
@@ -28,8 +29,8 @@ export const projectsData = [
     status: "In Development",
     statusPct: 50,
     team: "solo",
-    description: "Designed an AI system to detect explicit content in multimedia uploads while streaming. Uses CNNs for video frames, DistilBERT for text detection, and Floyd's Two-Pointer approach for efficient scanning. Supports region-specific moderation policies.",
-    technologies: ["Python", "DistilBERT", "CNN", "Floyd's Two-Pointer"],
+    description: "Designed an AI system to detect explicit content in multimedia uploads while streaming. Uses CNNs for images and video frames, DistilBERT for text detection, and timed plus scene-cut frame sampling for efficient video scanning. Supports region-specific moderation policies.",
+    technologies: ["Python", "FastAPI", "DistilBERT", "CNN"],
     highlights: ["Real-time scanning", "Multi-modal detection", "Region policies", "AI moderation"],
   },
   {
